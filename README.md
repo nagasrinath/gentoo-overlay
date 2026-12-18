@@ -6,6 +6,7 @@ Ebuilds for software by nagasrinath.
 |---|---|
 | [app-portage/emberge](https://github.com/nagasrinath/emberge) | Terminal interface for Portage that shows what will compile before you emerge |
 | [app-shells/diethist](https://github.com/nagasrinath/diethist) | SQLite-backed shell history with fuzzy Ctrl-R search, for bash, fish and zsh |
+| [x11-themes/darkly](https://github.com/Bali10050/Darkly) | Modern Qt application style and KWin decoration (Qt6/KF6) |
 
 ## Use it
 
@@ -13,7 +14,7 @@ Ebuilds for software by nagasrinath.
 sudo eselect repository add nagasrinath git https://github.com/nagasrinath/gentoo-overlay.git
 sudo emaint sync -r nagasrinath
 echo "*/*::nagasrinath ~amd64" | sudo tee /etc/portage/package.accept_keywords/nagasrinath
-sudo emerge -av app-portage/emberge app-shells/diethist
+sudo emerge -av app-portage/emberge app-shells/diethist x11-themes/darkly
 ```
 
 For emberge's latest commit instead of the release, accept `**` for it and
