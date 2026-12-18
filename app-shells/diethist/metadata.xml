@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>hi@srin.cc</email>
+		<name>nagasrinath</name>
+	</maintainer>
+	<longdescription>
+		diethist keeps your shell history in SQLite and searches it with a
+		fuzzy Ctrl-R picker, for bash, fish and zsh: a much smaller atuin, with
+		just the session-agnostic history and the search interface.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">nagasrinath/diethist</remote-id>
+		<bugs-to>https://github.com/nagasrinath/diethist/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
