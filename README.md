@@ -6,6 +6,7 @@ Ebuilds for software by nagasrinath.
 |---|---|
 | [app-portage/emberge](https://github.com/nagasrinath/emberge) | Terminal interface for Portage that shows what will compile before you emerge |
 | [app-shells/diethist](https://github.com/nagasrinath/diethist) | SQLite-backed shell history with fuzzy Ctrl-R search, for bash, fish and zsh |
+| [x11-terms/monstar-bin](https://github.com/rockorager/monstar) | CPU-rendered Wayland terminal based on libghostty (prebuilt) |
 | [x11-themes/darkly](https://github.com/Bali10050/Darkly) | Modern Qt application style and KWin decoration (Qt6/KF6) |
 
 ## Use it
